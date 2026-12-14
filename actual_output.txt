@@ -1,0 +1,27 @@
+WEEK 02 - STUDY-TIME STATISTICS
+--------------------------------
+Study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks : [42.0, 48.0, 55.0, 62.0, 68.0, 74.0, 81.0, 88.0]
+Mean: 2.8125
+Median: 2.7500
+Population variance (ddof=0): 1.5586
+Sample variance (ddof=1): 1.7812
+Population standard deviation: 1.2484
+Sample standard deviation: 1.3346
+Dot product: 1606.0000
+Population covariance: 18.6406
+Pearson correlation: 0.9950
+\nOUTLIER TEST (last value changed from 5 to 25)
+Original mean / median / population variance: 2.8125 / 2.7500 / 1.5586
+Outlier mean / median / population variance: 5.3125 / 2.7500 / 56.2461
+Constant vector test: standard deviation = 0; correlation is undefined.
+\nLearning rate 0.01: w=0.9950, b=0.0000, final loss=0.00998055
+\nLearning rate 0.1: w=0.9950, b=-0.0000, final loss=0.00998054
+\nSaved graph to outputs/loss_vs_iteration.png
+
+Calculation summary:
+mean=2.8125, median=2.7500, population_variance=1.5586, sample_variance=1.7812
+population_std=1.2484, sample_std=1.3346, dot_product=1606.0000, covariance=18.6406, correlation=0.9950
+outlier_mean=5.3125, outlier_median=2.7500, outlier_population_variance=56.2461
+learning_rate=0.01: loss_after_1_iteration=1.00000000, loss_after_500_iterations=0.00998055
+learning_rate=0.1: loss_after_1_iteration=1.00000000, loss_after_500_iterations=0.00998054
